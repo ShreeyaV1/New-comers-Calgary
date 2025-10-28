@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NewComer Hub Calgary</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <h1>🌍 NewComer Hub Calgary</h1>
+        <p>Your guide to thriving as a newcomer student</p>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Welcome to Calgary! You're Not Alone.</h2>
+            <p>Adjusting to a new education system is challenging. This hub connects you to resources and support.</p>
+        </section>
+
+        <section class="resources">
+            <h2>Quick Access Resources</h2>
+            <div class="grid">
+                <div class="card emergency">
+                    <h3>🆘 Immediate Help</h3>
+                    <p><strong>Calgary Immigrant Services:</strong> 403-265-1120</p>
+                    <p><strong>Kids Help Phone:</strong> 1-800-668-6868</p>
+                </div>
+                <div class="card">
+                    <h3>📚 Academic Support</h3>
+                    <p><strong>Calgary Public Library:</strong> Free tutoring, homework help, ESL programs</p>
+                </div>
+                <div class="card">
+                    <h3>🌐 Settlement Services</h3>
+                    <p><strong>CCIS & Centre for Newcomers:</strong> Free services, language classes</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="adjustment">
+            <h2>Academic Adjustment Guide</h2>
+            <div class="grid">
+                <div class="tip">
+                    <h3>📖 Curriculum Differences</h3>
+                    <ul>
+                        <li>Alberta focuses on critical thinking and inquiry-based learning</li>
+                        <li>Letter grades (A-F) - process matters, not just results</li>
+                        <li>Class participation counts - speak up!</li>
+                        <li>Multiple solution methods are valued</li>
+                    </ul>
+                </div>
+                <div class="tip">
+                    <h3>📝 Study Tips</h3>
+                    <ul>
+                        <li>Ask questions - teachers expect it!</li>
+                        <li>Use teacher office hours for free help</li>
+                        <li>Collaboration is encouraged (when allowed)</li>
+                        <li>Communicate early about deadlines</li>
+                    </ul>
+                </div>
+                <div class="tip">
+                    <h3>🎯 Common Challenges</h3>
+                    <ul>
+                        <li>Significant figures rules differ</li>
+                        <li>Learn MLA/APA citation styles</li>
+                        <li>Academic integrity is very strict</li>
+                        <li>Balance homework and self-care</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="services">
+            <h2>Calgary Services</h2>
+            <input type="text" id="search" placeholder="Search: ESL, Tutoring, Mental Health...">
+            <div id="servicesList"></div>
+        </section>
+
+        <section class="connect">
+            <h2>Connect With a Peer Mentor</h2>
+            <form id="form">
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <select id="category" name="category" required>
+                    <option value="">What do you need help with?</option>
+                    <option>Academic Adjustment</option>
+                    <option>English Language Support</option>
+                    <option>Cultural Adjustment</option>
+                    <option>University Applications</option>
+                </select>
+                <textarea id="message" name="message" placeholder="Tell us about your situation..." rows="3"></textarea>
+                <button type="submit">Request Mentor Connection</button>
+            </form>
+            <div id="message-status"></div>
+        </section>
+
+        <section class="about">
+            <h2>About This Hub</h2>
+            <p>Created by a student who experienced transitioning to Canadian education. This resource makes your adjustment smoother.</p>
+            <p><strong>Remember:</strong> Asking for help is strength, not weakness.</p>
+        </section>
+    </div>
+
+    <footer>Built with ❤️ by a fellow newcomer student | Calgary, Alberta 2025</footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
